@@ -118,6 +118,7 @@ A list of awesome links to articles, websites, videos, and more
 - This is what a digital coup looks like: https://www.ted.com/talks/carole_cadwalladr_this_is_what_a_digital_coup_looks_like
 - Python: The Documentary: https://www.youtube.com/watch?v=GfH4QL4VqJ0&list=WL
 - Vite: The Documentary: https://www.youtube.com/watch?v=bmWQqAKLgT4
+- About AI, at DDD Europe: https://www.youtube.com/watch?v=0-6-f94n_9M
 
 ## 💻 Other
 - Database transactions explained: https://www.youtube.com/watch?v=5ZjhNTM8XU8
